@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0a12" />
+  <title>O:H/H — Welcome to the Archives</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Welcome to the Archives.</h1>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-title">O:H/H</div>
+    <div class="speech-bubble">
+    <div class="bubble-text active">感謝您的閱覽。儘管我所做的僅是分類、校正和再編，資料庫的整合仍然是一件浩大的工程。</div>
+		<div class="bubble-text">如果先前並未拜訪其他平行次元，這應當是您與我的第一次會面。您不需要知道我的名字，若在這個場合下得有個稱呼的話，「隱者」已經足以囊括我的所有了。</div>
+		<div class="bubble-text">我既不屬於天堂，也不屬於地獄，亦不屬於人間，因此立場足夠中立，得以擔任資料庫的編者。或許日後您還會在其他文章的序言中看見我的蹤影。</div>
+		<div class="bubble-text">本篇在資料庫中被歸類於ꙮ分類。符號本身是西里爾字母О的變形，原先僅於古手稿中可見。「серафими многоꙮчитїи」意指「多眼的熾天使」。</div>
+		<div class="bubble-text">以天堂／人間／地獄為中心，包括了世界間的關係性、環境和體系、重要人物相關記述以及部分歷史。人類對於天堂與地獄之住民的認識十分有限，因此以其為本篇的主要受眾、用人類較能輕鬆理解的方式闡敘。</div>
+		<div class="bubble-text">希望能對您有所助益。</div>
+      <span class="arrow"></span>
+    </div>
+    <img class="reader" src="images/IMG_5344.png" alt="Mascot Reader">
+  </section>
+
+  <section class="container">
+    <div class="section-heading"><h2>世界概要</h2></div>
+    <div class="tv-frame">
+      <div class="tv-frame-inner">
+		  <div class="tv-slider">
+          <button class="slide-btn prev-btn" id="tv-prev">◀</button>
+          <button class="slide-btn next-btn" id="tv-next">▶</button>
+
+          <div class="slide-item active">
+            <img src="images/1.png" alt="天國" />
+          </div>
+          <div class="slide-item">
+            <img src="images/2.png" alt="地獄" />
+          </div>
+          <div class="slide-item">
+            <img src="images/3.png" alt="人間" />
+          </div>
+			  <div class="slide-item">
+            <img src="images/4.png" alt="天使" />
+          </div>
+			  <div class="slide-item">
+            <img src="images/5.png" alt="惡魔" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="section-heading"><h2>重要典籍</h2></div>
+    <div class="texts">
+      <ul class="texts-list" id="books-menu">
+        <li class="active" data-target="book-1"><span class="star">&#10022;</span>天國歷年記事</li>
+        <li data-target="book-2"><span class="star">&#10022;</span>奧菲歐啟示錄</li>
+        <li data-target="book-3"><span class="star">&#10022;</span>真理紀實</li>
+        <li data-target="book-4"><span class="star">&#10022;</span>靈薄獄見聞</li>
+        <li data-target="book-5"><span class="star">&#10022;</span>組織名冊</li>
+      </ul>
+		
+		<div class="books-content-wrapper">
+      <article class="parchment active" id="book-1">
+        <h3>【天國歷年記事】</h3>
+        <p>自╕Ω«╞┐≥Ñó始由ºHªW撰寫，其記載之人事物對天國有著重大的影響力，不計好壞，目的在於雋永歷史事件，此外亦含有對促進全體天國住民利益者致上敬意的意涵。</p>
+      </article>
+			
+	<article class="parchment" id="book-2">
+		<h3>【奧菲歐啟示錄】</h3>
+        <p>地獄流傳已久的古老傳聞，曾有以肉身形式來到地獄遊歷、最後行方不明的人類賢者，其名為奧菲歐。在奧菲歐最後留下足跡的地方尋獲了據說是記載著他在遊歷期間所見所聞的日記本，由於其內容除紀實以外還包含了對未來的預言等，眾稱其「奧菲歐啟示錄」。凡是非新生的地獄住民都能將啟示錄中的幾篇名預言倒背如流，但事實上被廣泛流傳的有大半都是偽造，看過啟示錄真跡的住民屬於非常罕見的，更別說這些人也不一定親自解讀過啟示錄的文字。</p>
+	</article>
+			
+	<article class="parchment" id="book-3">
+		<h3>【真理紀實】</h3>
+        <p>由Ñ╝¬╛所著，其作為天堂住民已有千年之久，長時間投入天國生態的觀察，至今仍然在紀實文學界及生態學界十分活躍。此作紀錄了較為普遍的天國生態和特有生物。</p>
+	</article>
+			
+	<article class="parchment" id="book-4">
+		<h3>【靈薄獄見聞】</h3>
+        <p>從人類學者ª²ñBíP¬ⁿºQªN¡C¿╜所著的《»½ª▒》中抽取了精華內容並加以註解，於地獄發行。原作描繪了其以精神形式在地獄滯留時的見聞，對生物和環境有相當詳盡的描述，蓋出現了此重編版本，至今仍然在對外介紹地獄生態時常被引用。</p>
+	</article>
+			
+	<article class="parchment" id="book-5">
+		<h3>【組織名冊】</h3>
+        <p>三界現存組織名冊。目前名單如下：穹頂、八端、回祿與沙鐘、七魔神、八芒星學會、事務所。</p>
+	</article>
+			
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-heading"><h2>人物檔案</h2></div>
+      <div class="char-tabs" id="char-tabs-menu">
+        <span class="active" data-target="group-heaven"><span class="star">&#10022;</span>天國</span>
+        <span data-target="group-hell"><span class="star">&#10022;</span>地獄</span>
+        <span data-target="group-society"><span class="star">&#10022;</span>八芒星學會</span>
+      </div>
+    </div>
+    
+    <div class="scallop scallop-top"></div>
+    <div class="char-band">
+      <div class="char-scroller active" id="group-heaven">
+        <div class="char-card">
+          <img src="images/H2.png" alt="勤勉"/>
+        </div>
+        <div class="char-card">
+          <img src="images/H1.png" alt="貞潔"/>
+        </div>
+        <div class="char-card">
+          <img src="images/H3.png" alt="博愛"/>
+        </div>
+        <div class="char-card">
+          <img src="images/H4.png" alt="寬容"/>
+        </div>
+        <div class="char-card">
+          <img src="images/H5.png" alt="忠義"/>
+        </div>
+		  <div class="char-card">
+          <img src="images/H6.png" alt="跋扈"/>
+        </div>
+      </div>
+		
+		<div class="char-scroller" id="group-hell">
+        <div class="char-card">
+          <img src="images/HELL1.png" alt="使者"/>
+        </div>
+			<div class="char-card">
+          <img src="images/HELL2.png" alt="墮天使"/>
+        </div>
+			<div class="char-card">
+          <img src="images/HELL3.png" alt="守門人"/>
+        </div>
+			<div class="char-card">
+          <img src="images/HELL4.png" alt="信使"/>
+        </div>
+			<div class="char-card">
+          <img src="images/HELL5.png" alt="誘惑"/>
+        </div>
+        </div>
+		
+		<div class="char-scroller" id="group-society">
+        <div class="char-card">
+          <img src="images/81.png" alt="會長"/>
+        </div>
+			<div class="char-card">
+          <img src="images/82.png" alt="左副"/>
+        </div>
+			<div class="char-card">
+          <img src="images/83.png" alt="右副"/>
+        </div>
+			<div class="char-card">
+          <img src="images/84.png" alt="知識"/>
+        </div>
+			<div class="char-card">
+          <img src="images/85.png" alt="紀錄"/>
+        </div>
+        </div
+		
+    </div>
+    <div class="scallop scallop-bottom"></div>
+  </section>
+
+  <footer class="site-footer">
+    <p class="discord">Discord@uvu_ru3</p>
+    <a href="#top">回到頂部</a>
+  </footer>
+
+	
+	<script>
+  const textSegments = document.querySelectorAll('.speech-bubble .bubble-text');
+  let currentTextIndex = 0;
+
+  function rotateSpeechBubble() {
+    if (textSegments.length === 0) return;
+    textSegments[currentTextIndex].classList.remove('active');
+    currentTextIndex = (currentTextIndex + 1) % textSegments.length;
+    textSegments[currentTextIndex].classList.add('active');
+  }
+  setInterval(rotateSpeechBubble, 5000);
+</script>
+	  
+	  <script>
+    const menuItems = document.querySelectorAll('#books-menu li');
+    const bookContents = document.querySelectorAll('.parchment');
+
+    menuItems.forEach(item => {
+      item.addEventListener('click', () => {
+        menuItems.forEach(i => i.classList.remove('active'));
+        bookContents.forEach(c => c.classList.remove('active'));
+        item.classList.add('active');
+        const targetId = item.getAttribute('data-target');
+        const targetContent = document.getElementById(targetId);
+        if (targetContent) {
+          targetContent.classList.add('active');
+        }
+      });
+    });
+  </script>
+	
+	  <script>
+    const charTabs = document.querySelectorAll('#char-tabs-menu span');
+    const charGroups = document.querySelectorAll('.char-scroller');
+
+    charTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        charTabs.forEach(t => t.classList.remove('active'));
+        charGroups.forEach(g => g.classList.remove('active'));
+        tab.classList.add('active');
+        const targetGroupId = tab.getAttribute('data-target');
+        const targetGroup = document.getElementById(targetGroupId);
+        if (targetGroup) {
+          targetGroup.classList.add('active');
+        }
+      });
+    });
+  </script>
+		
+		<script>
+    const slides = document.querySelectorAll('.tv-slider .slide-item');
+    const prevBtn = document.getElementById('tv-prev');
+    const nextBtn = document.getElementById('tv-next');
+    let currentSlideIndex = 0;
+
+    function showSlide(index) {
+      slides[currentSlideIndex].classList.remove('active');
+      currentSlideIndex = (index + slides.length) % slides.length;
+      slides[currentSlideIndex].classList.add('active');
+    }
+    nextBtn.addEventListener('click', () => {
+      showSlide(currentSlideIndex + 1);
+    });
+    prevBtn.addEventListener('click', () => {
+      showSlide(currentSlideIndex - 1);
+    });
+  </script>
+	  
+</body>
+</html>
